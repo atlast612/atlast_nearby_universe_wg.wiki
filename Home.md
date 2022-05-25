@@ -3,6 +3,13 @@ Welcome to the wiki!
 All the text here is preliminary and needs our efforts to improve!
 
 
+## About AtLAST
+
+- [[About AtLAST]]
+
+
+## Science Cases
+
 Here are the science cases. They should indicate what is the current knowledge, what are the open science questions, why AtLAST is unique, and what kind of surveys will achieve the science goals. 
 
 - [[Science Case: Dust]]
@@ -16,6 +23,8 @@ Here are the science cases. They should indicate what is the current knowledge, 
 - ...
 
 
+## Survey Designs
+
 Here are the survey designs. They should include what instruments are demanded and what integration time is needed. 
 
 - [[Survey Design: Dust continuum survey in nearby galaxies]]
@@ -27,5 +36,12 @@ Here are the survey designs. They should include what instruments are demanded a
 - [[Survey Design: NII line survey in nearby galaxies]]
 
 - ...
+
+
+## Linking science goals to surveys
+
+...
+
+
 
 
