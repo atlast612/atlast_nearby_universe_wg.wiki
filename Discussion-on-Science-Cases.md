@@ -1,0 +1,13 @@
+- dust emission shape
+  - SED shape
+- dust masses
+  - mass function? dust-to-gas fraction? what are the open questions?
+- dust composition constraints 
+  - grain properties?
+- transition to free-free
+  - pin-pointing AME? 
+  - spatial distributions? etc.
+- link to star formation
+  - calibrating SFR?
+  - is it biased to use mid-IR alone for the SFR as in most current studies? 
+- ...
