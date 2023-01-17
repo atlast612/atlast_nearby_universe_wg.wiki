@@ -7,7 +7,7 @@
   - Continuum multi-chroic: 10,000 x 10,000 pix?
 
 
-| Technical Requirements | For Nearby Galaxies |
+| Technical Requirements | For Nearby Universe Science Cases (To Be Worked Out) |
 |---|---|
 | Diameter | 50 m |
 | Instantaneous Field of View | 2 sq. deg |
