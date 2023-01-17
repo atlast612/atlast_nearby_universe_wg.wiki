@@ -1,16 +1,19 @@
 Welcome to the wiki!
 
-All the text here is preliminary and needs our efforts to improve!
-
 
 ## About AtLAST
 
 - [[About AtLAST]]
 
 
-## Science Cases
+## All AtLAST Science Use Cases
 
-Here are the science cases. They should indicate what is the current knowledge, what are the open science questions, why AtLAST is unique, and what kind of surveys will achieve the science goals. 
+- [Public document: atlast_usecase_summary.pdf](https://www.atlast.uio.no/design-study/wp6-science/atlast_usecase_summary.pdf)
+
+
+## Nearby Universe/Galaxies' Science Use Cases
+
+Here are the science cases. What are the most intriguing open science questions that can be uniquely answered by a very large submillimeter single dish telescope? 
 
 - [[Science Case: Dust]]
 
@@ -25,7 +28,7 @@ Here are the science cases. They should indicate what is the current knowledge, 
 
 ## Survey Designs
 
-Here are the survey designs. They should include what instruments are demanded and what integration time is needed. 
+Here are the survey designs. Just imagine: what kinds of large surveys that must be done with a very large submillimeter single dish telescope? what instruments are demanded and what integration time and survey depths are needed?
 
 - [[Survey Design: Dust continuum survey in nearby galaxies]]
 
