@@ -35,6 +35,8 @@ What are the most intriguing open science questions that can be uniquely answere
 
 - [[Science Case: Photodissociation Region]]
 
+- [[Science Case: Circumgalactic Medium]]
+
 - ...
 
 
