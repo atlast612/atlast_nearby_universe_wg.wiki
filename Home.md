@@ -6,6 +6,61 @@ Welcome to the wiki!
 - [[About AtLAST]]
 
 
+## Working Group Telecons
+
+- Feb 8-9, 2023: 
+    - Slides: https://docs.google.com/presentation/d/1vEooOi1Kq3KQG1oZ9hNYeYG16oXnm2nGQnf8xLGjWMI/edit?usp=sharing
+
+
+## AtLAST Nearby Universe Top Science Themes
+
+### **NEW FRONTIERS**
+
+What are the new frontiers of nearby galaxy science that really need AtLAST 50m? 
+
+- **_Hello neighbors: everything unknown about The Local Group_**
+  - why AtLAST? AtLAST has the unique total power sensitivity to map the Magellanic Clouds at an unprecedented resolution. Interferometers have severe missing flux for the faint, diffuse emission. 
+  - what's revolutionary? The faint, diffuse dust and gas have been elusive and never well known before... 
+  - mapping is needed
+  - (Github discussion thread: https://github.com/atlast612/atlast_nearby_universe_wg/discussions/5)
+
+- **_The breaths of galaxies: revolutionary views of The Circumgalactic Medium_**
+  - (Github discussion thread: https://github.com/atlast612/atlast_nearby_universe_wg/discussions/6)
+
+- **_New dimension of physics: unveiling the rise and fall of The Magnetic Fields of Galaxies_**
+  - (Github discussion thread: https://github.com/atlast612/atlast_nearby_universe_wg/discussions/7)
+
+- ...
+
+### **MUST-DO LEGACY SURVEYS**
+
+What are the must-do surveys for nearby galaxies with AtLAST 50m?
+
+- **_Full inventory of (sub-)mm lines_**
+  - including dense gas tracers, isotopologues, high-J CO, [CI], H2O, OH+, CH+, etc.
+  - can be done with smaller single-dish telescopes or interferometers, though with unrealistic observing times and different resolutions.
+
+- **_Full census of the local Universe_**
+  - gas and dust survey for a large, volume-limited sample
+  - mapping speed is important
+  - can be done with smaller telescopes, though with unrealistic observing times.
+
+- ...
+
+
+## Linking science goals to survey and instrumental designs
+
+Imagine next-generation instruments (in 5-10 years)
+
+- **_Multi-chroic Camera_**
+  - 
+
+- **_Multi-beam, wide-band Heterodyne_**
+
+- **_Large-format IFU_**
+
+
+
 ## AtLAST User-Submitted Science Use Cases
 
 - [Public document: atlast_usecase_summary.pdf](https://www.atlast.uio.no/design-study/wp6-science/atlast_usecase_summary.pdf)
@@ -20,45 +75,7 @@ Welcome to the wiki!
     | Circum-Galactic Medium of Galaxies | Claudia Cicone |
     | _**More? Please enter it in our [Discussions](https://github.com/atlast612/atlast_nearby_universe_wg/discussions) channel!**_ | |
 
-   
 ---
-
-## What are the top science themes in nearby galaxies 
-
-What are the most intriguing open science questions that can be uniquely answered by a very large submillimeter single dish telescope? 
-
-- [[Science Case: Dust]]
-
-- [[Science Case: Molecular Gas]]
-
-- [[Science Case: Star Formation]]
-
-- [[Science Case: Photodissociation Region]]
-
-- [[Science Case: Circumgalactic Medium]]
-
-- ...
-
-
-## What are the must-do surveys for nearby galaxies?
-
-Just imagine: what kind of large surveys must be done with a very large submillimeter single dish telescope? what instruments are demanded and what integration time and survey depths are needed?
-
-- [[Survey Design: AtLAST dust continuum survey in nearby galaxies]]
-
-- [[Survey Design: AtLAST CO line survey in nearby galaxies]]
-
-- [[Survey Design: AtLAST CI line survey in nearby galaxies]]
-
-- [[Survey Design: AtLAST NII line survey in nearby galaxies]]
-
-- ...
-
-
-## Linking science goals to surveys
-
-...
-
 
 
 
