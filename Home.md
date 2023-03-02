@@ -23,12 +23,15 @@ What are the new frontiers of nearby galaxy science that really need AtLAST 50m?
   - what's revolutionary? The faint, diffuse dust and gas have been elusive and never well known before... 
   - mapping is needed
   - (Github discussion thread: https://github.com/atlast612/atlast_nearby_universe_wg/discussions/5)
+  - (Overleaf readlink link: https://www.overleaf.com/read/zwgszttpnhcw  -- _editable link to be shared via email_)
 
 - **_The breaths of galaxies: revolutionary views of The Circumgalactic Medium_**
   - (Github discussion thread: https://github.com/atlast612/atlast_nearby_universe_wg/discussions/6)
+  - (Overleaf readlink link: https://www.overleaf.com/read/wrkfpyrphyhq  -- _editable link to be shared via email_)
 
 - **_New dimension of physics: unveiling the rise and fall of The Magnetic Fields of Galaxies_**
   - (Github discussion thread: https://github.com/atlast612/atlast_nearby_universe_wg/discussions/7)
+  - (Overleaf readlink link: https://www.overleaf.com/read/svhmwgfjwwqy  -- _editable link to be shared via email_)
 
 - ...
 
