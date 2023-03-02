@@ -50,10 +50,11 @@ What are the must-do surveys for nearby galaxies with AtLAST 50m?
 
 ## Linking science goals to survey and instrumental designs
 
-Imagine next-generation instruments (in 5-10 years)
+Imagine next-generation instruments (in 5-10 years). **_What instruments will be built also depends on what science we want to do!_**
+
+![20230208 AtLAST WP6 1 2 Nearby Universe Working Group Telecon 2023A - Envisions of next-generation instruments](https://user-images.githubusercontent.com/6521499/222485388-57b90d30-4405-4511-aa53-13bf6c0788b8.png)
 
 - **_Multi-chroic Camera_**
-  - 
 
 - **_Multi-beam, wide-band Heterodyne_**
 
